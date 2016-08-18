@@ -2,32 +2,32 @@
 ===
 
 
-###Overview
+### 概述
 
-* **[[Introduction|openthos-goal-en]]**
+* **[|openthos-goal-en]]**
 * **[[Plan|2016-work-manpower-plan-en]]**
 * **[[Progress|progress-before-20160115-en]]**
 * **[[News|]]** 
 
 
 
-### Getting start
+### 周汇报
 
 * **[[How to get an openthos-image]]**
 * **[[How to install|Download_Build_Run_OTO]]**
 
 
 
-### Download and building
+### 研发知识库
 
-* **[[Requirements]]**
-* **[[Establishing a Build Environment]]**
+* **[[Linux交流分享]]**
+* **[[交流分享]]**
 
-* **[[Downloading the Source|Downloading the source]]**
+* **[[Vim交流分享|Git交流分享]]**
 
-* **[[How to Building the System]]**
+* **[[Android 界面交流分享]]**
 
-* **[[Troubleshootting|Known Issues]]**
+* **[[Android　服务交流分享]]**
 
 
 ###Sub Projects
