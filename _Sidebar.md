@@ -2,21 +2,16 @@
 ===
 
 
-### 概述
-
-* **[|openthos-goal-en]]**
-* **[[Plan|2016-work-manpower-plan-en]]**
-* **[[Progress|progress-before-20160115-en]]**
-* **[[News|]]** 
-
-
-
 ### 周汇报
+#### 7月周报
+* **[[2016年第30周(0724–0730)Android-App研发周报]]**
 
-* **[[How to get an openthos-image]]**
-* **[[How to install|Download_Build_Run_OTO]]**
-
-
+#### ８月周报
+* **[[2016年第31周(0731–0806)Android-App研发周报]]**
+* **[[2016年第32周(0807--0813)Android-App研发周报]]**
+* **[[2016年第33周(0814–0820)Android-App研发周报]]**
+* **[[2016年第34周(0821--0827)Android-App研发周报]]**
+* **[[2016年第35周(0828--0903)Android-App研发周报]]**
 
 ### 研发知识库
 
@@ -30,24 +25,3 @@
 * **[[Android　服务交流分享]]**
 
 
-###Sub Projects
-
-  * [Xposed Howto](https://github.com/openthos/xposed-analysis/wiki) 
-  * [[Secure boot Howto|Secure-Boot]]
-  * [[Recovery_for_windows|recovery_for_windows]]
-  * [[Multi-Window|谢仲天]]
-  * [[CTS Howto|CTS]]
-
-###Development
-
-* **[[introduction|develop_introductioin]]**
-
-* **[Using repo](https://code.google.com/p/git-repo/)**
-
-* **[Learning git](http://git-scm.com/)**
-
-* **[[Project members|developer list]]**
-
-
-> **NOTE:** 
-> - read zh-CN please click [[中文主页|Home-zh_CN]].
