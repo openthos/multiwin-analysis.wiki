@@ -1,0 +1,25 @@
+## A. 如何安装Android x86系统文件
+第一步：将android_x86_64.iso　拷贝到U盘
+
+１．sudo fdisk -l
+查看usb的
+
+２．sudo dd if=android_x86_64.iso of=/dev/sdb
+
+第二步：
+1.;
+
+2.;
+
+3.;
+
+4.;
+
+## B. 使用Android x86系统的技巧
+１．切换到终端Terminal，命令行模式
+
+alt + F1
+
+２．切换到Android图形界面
+
+alt + F7
