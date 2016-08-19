@@ -7,13 +7,14 @@
 ２．sudo dd if=android_x86_64.iso of=/dev/sdb
 
 第二步：
+
 1.;
 
-2.;
+2.按f12;
 
-3.;
+3.EFI 忽略;
 
-4.;
+4.其他选择,都选择Yes;
 
 ## B. 使用Android x86系统的技巧
 １．切换到终端Terminal，命令行模式
