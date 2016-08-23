@@ -37,3 +37,10 @@ grep -rn "physical dimensions"  ./kernel/debug/dri/0/i915_display_info
 得到结果：
 
 physical dimensions: 340x190mm
+
+
+**5.如何使用命令行进行计算**
+
+python，回车
+
+再输入数字，进行各种计算
