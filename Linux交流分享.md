@@ -1,10 +1,10 @@
 # Linux交流分享
 
-**1.用Android Grok查找代码**
+**５.用Android Grok查找代码**
 
 http://192.168.0.33:8080/source/
 
-**2.如何查找文件**
+**４.如何查找文件**
 
 find ./ -name build.prop
 
@@ -16,7 +16,7 @@ find -iname build.prop
 
 sudo su
 
-**４.如何查屏幕分辨率**
+**２.如何查屏幕分辨率**
 
 第１步：切换成root用户
 
@@ -39,7 +39,7 @@ grep -rn "physical dimensions"  ./kernel/debug/dri/0/i915_display_info
 physical dimensions: 340x190mm
 
 
-**5.如何使用命令行进行计算**
+**１.如何使用命令行进行计算**
 
 python，回车
 
