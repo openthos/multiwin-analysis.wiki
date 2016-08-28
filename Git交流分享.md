@@ -1,1 +1,3 @@
-# Git交流分享
+## 撤销补丁
+
+git reset HEAD^
